@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alshami_teal">#1F7F80</color>
+    <color name="alshami_teal_dark">#0F3F40</color>
+    <color name="alshami_teal_light">#EAF4F4</color>
+    <color name="alshami_gold">#C9A96A</color>
+    <color name="alshami_gold_light">#F8F3E9</color>
+    <color name="alshami_wine">#7A2E3F</color>
+    <color name="alshami_bg_light">#FAF6EE</color>
+    <color name="alshami_bg_dark">#0F1A1B</color>
+    <color name="alshami_surface_light">#FFFFFF</color>
+    <color name="alshami_surface_dark">#182627</color>
+    <color name="alshami_text_primary_light">#1A1A1A</color>
+    <color name="alshami_text_primary_dark">#FFFFFF</color>
+    <color name="alshami_text_secondary_light">#6B7280</color>
+    <color name="alshami_text_secondary_dark">#A0AEC0</color>
+    <color name="alshami_border_light">#E5E7EB</color>
+    <color name="alshami_border_dark">#2D3748</color>
+</resources>
