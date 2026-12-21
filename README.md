@@ -1,1 +1,0 @@
-# Alshami-Store-Android
