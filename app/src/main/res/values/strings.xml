@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- اسم وهوية المتجر -->
+    <string name="app_name">الشامي ستور</string>
+    <string name="store_full_name">الشامي ستور للعطور والتجميل</string>
+    <string name="store_tagline">فخامة العطور الشرقية والفرنسية والبخور العدني الفاخر</string>
+    <string name="store_phone">+967 779 771 624</string>
+    <string name="store_address">صنعاء - شارع الستين الغربي - مقابل مستشفى الشامي</string>
+
+    <!-- شريط التنقل السفلي -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_categories">الأقسام</string>
+    <string name="nav_brands">الماركات</string>
+    <string name="nav_cart">السلة</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_admin">الإدارة</string>
+
+    <!-- العملات الرسمية -->
+    <string name="currency_sar">ر.س</string>
+    <string name="currency_yer">ر.ي</string>
+    <string name="currency_usd">$</string>
+
+    <!-- أزرار وواجهات شائعة -->
+    <string name="btn_add_to_cart">إضافة إلى السلة</string>
+    <string name="btn_buy_now">شراء فوري</string>
+    <string name="btn_checkout">إتمام الطلب</string>
+    <string name="badge_sale">خصم</string>
+    <string name="badge_out_of_stock">نفدت الكمية</string>
+    <string name="empty_cart">سلة التسوق فارغة</string>
+    <string name="contact_whatsapp">مراسلة عبر واتساب</string>
+</resources>
